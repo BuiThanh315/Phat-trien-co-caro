@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<style>
+    table{
+        border-collapse: collapse;
+    }
+    td {
+        width: 25px;
+        height: 25px;
+        border: 1px solid black;
+        text-align: center;
+        cursor: pointer;
+    }
+</style>
+<body>
+    <table id="gameBoard"></table>
+</body>
+</html>
+<script src="cell.js"></script>
+<script src="board.js"></script>
+<script>
+    let gameBoard = new GameBoard(20,20);
+    gameBoard.draw();
+</script>
